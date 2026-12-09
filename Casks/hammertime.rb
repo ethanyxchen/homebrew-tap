@@ -1,6 +1,6 @@
 cask "hammertime" do
-  version "1.2.11"
-  sha256 "459cf6c15ad22e01989920cb170a21b6e0f978b5ed4e6e7a2bce0ed79e2871b5"
+  version "1.2.12"
+  sha256 "9dc4ee57cf9d8c0d5b271b435ef80a6b9737998220aea181bb4e67ef7ee3700c"
 
   url "https://github.com/ethanyxchen/Hammertime/releases/download/v#{version}/Hammertime-#{version}.zip"
   name "Hammertime"
